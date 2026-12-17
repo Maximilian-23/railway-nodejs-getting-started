@@ -9,11 +9,11 @@
 <%- include ("../partials/nav.ejs") %>
 
 <div class="container">
-<h2>Database Results</h2>
+<h2>Database Output (Node.js)</h2>
 
 <ul>
     <% results.forEach(function(r) { %>
-        <li><%= r.id %> - <%= r.name %></li>
+        <li>Read from DB: <%= r.tick %> <%= r.random_string %></li>
     <% }); %>
 </ul>
 
